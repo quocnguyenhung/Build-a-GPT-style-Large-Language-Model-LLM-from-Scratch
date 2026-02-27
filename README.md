@@ -73,3 +73,4 @@ The `.gitignore` excludes `*.npz` and `models/*.npz`, so the large model file is
 ## License
 
 Use and adapt as you like; consider adding a LICENSE file if you want to specify terms.
+# Build-a-GPT-style-Large-Language-Model-LLM-from-Scratch
